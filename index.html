@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jalan Time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+<div class="nav__logo">
+  Jalan<span>Time</span>
+</div>
+
+  <ul class="nav__links">
+    <li><a href="#destinations">Destinasi</a></li>
+    <li><a href="#journeys">Journey</a></li>
+    <li><a href="#stories">Cerita</a></li>
+    <li><a href="#about">Tentang</a></li>
+  </ul>
+
+  <a href="#destinations" class="nav__cta">
+    Mulai Menjelajah
+  </a>
+
+  <button class="nav__hamburger" id="hamburger">
+    &#9776;
+  </button>
+</nav>
+
+  <header class="hero">
+    <div class="hero__bg">
+      <div class="hero__grain"></div>
+      <div class="hero__circle hero__circle--1"></div>
+      <div class="hero__circle hero__circle--2"></div>
+    </div>
+    <div class="hero__content">
+      <span class="hero__tag">Menjelajah Dunia</span>
+      <h1 class="hero__title">
+        Dunia<br><em>Menunggu</em><br>Kamu.
+      </h1>
+      <p class="hero__sub">Temukan dunia dengan cara yang berbeda. Dari pegunungan yang tenang hingga pantai tropis yang memukau — setiap perjalanan membawa cerita baru untuk dikenang.</p>
+      <div class="hero__actions">
+        <a href="#destinations" class="btn btn--primary">Temukan Destinasi</a>
+        <a href="#stories" class="btn btn--ghost">Baca Berita ↓</a>
+      </div>
+    </div>
+<div class="hero__card-stack">
+  <div class="card-img card-img--back">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Beach" />
+    <span>Maldives</span>
+  </div>
+
+  <div class="card-img card-img--front">
+    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=80" alt="Bali" />
+    <span>Bali, Indonesia</span>
+  </div>
+</div>
+    </div>
+    <div class="hero__scroll-hint">scroll</div>
+  </header>
+
+<section class="stats">
+
+  <div class="stats__item">
+    <strong>148+</strong>
+    <span>Negara Dijelajahi</span>
+  </div>
+
+  <div class="stats__divider"></div>
+
+  <div class="stats__item">
+    <strong>32k</strong>
+    <span>Wisatawan Liburan</span>
+  </div>
+
+  <div class="stats__divider"></div>
+
+  <div class="stats__item">
+    <strong>9.8</strong>
+    <span>Rating Rata-rata</span>
+  </div>
+
+  <div class="stats__divider"></div>
+
+  <div class="stats__item">
+    <strong>500+</strong>
+    <span>Rute Pilihan</span>
+  </div>
+
+</section>
+
+<section class="destinations" id="destinations">
+
+  <div class="section-header">
+    <p class="section-tag">Mau ke mana selanjutnya?</p>
+    <h2 class="section-title">
+      Destinasi <em>Populer</em>
+    </h2>
+  </div>
+
+  <div class="destinations__grid">
+
+    <article class="dest-card dest-card--big">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=80" alt="Bali" />
+
+      <div class="dest-card__overlay">
+        <span class="dest-card__tag">INDONESIA</span>
+        <h3>Bali</h3>
+        <p>Pantai eksotis, budaya yang hangat, dan sunset yang memukau.</p>
+        <a href="#" class="dest-card__link">Jelajahi →</a>
+      </div>
+    </article>
+
+<article class="dest-card">
+
+<img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=500&q=80" alt="Braga Bandung" />
+
+  <div class="dest-card__overlay">
+
+    <span class="dest-card__tag">
+      SPAIN
+    </span>
+
+    <h3>
+      MADRID
+    </h3>
+
+    <p>
+      Surga tersembunyi dengan kota yang keren,
+     dan pemandangan yang tenang.
+    </p>
+
+    <a href="#" class="dest-card__link">
+      Jelajahi →
+    </a>
+
+  </div>
+
+</article>
+
+    <article class="dest-card">
+      <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=500&q=80" alt="Singapura" />
+
+      <div class="dest-card__overlay">
+        <span class="dest-card__tag">ASIA</span>
+        <h3>Singapura</h3>
+        <p>Kota modern dengan perpaduan budaya dan teknologi.</p>
+        <a href="#" class="dest-card__link">Jelajahi →</a>
+      </div>
+    </article>
+
+    <article class="dest-card">
+      <img src="https://images.unsplash.com/photo-1570789210967-2cac24afeb00?w=500&q=80" alt="Labuan Bajo" />
+
+      <div class="dest-card__overlay">
+        <span class="dest-card__tag">INDONESIA</span>
+        <h3>Labuan Bajo</h3>
+        <p>Surga tropis dengan laut jernih dan pulau eksotis.</p>
+        <a href="#" class="dest-card__link">Jelajahi →</a>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+<section class="how" id="journeys">
+    <div class="how__content">
+
+<h2 class="section-title">
+  Rencanakan perjalananmu<br>
+  dalam <em>3 langkah</em>
+</h2>
+      <div class="how__steps">
+        <div class="step">
+          <span class="step__num">01</span>
+          <div>
+            <h4>Pilih Destinasi Impian</h4>
+            <p>Temukan tempat terbaik mulai dari pantai tropis,
+      pegunungan tenang, hingga kota modern.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step__num">02</span>
+          <div>
+            <h4>Atur Perjalananmu</h4>
+            <p>esuaikan perjalanan sesuai gaya liburan,
+      budget, dan pengalaman yang kamu inginkan.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step__num">03</span>
+          <div>
+            <h4>Nikmati Liburan</h4>
+            <p>Tinggal berangkat dan ciptakan momen
+      yang tak terlupakan di setiap perjalanan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="how__visual">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80" alt="Traveller on mountain" />
+      <div class="how__badge">
+        <strong>4.9★</strong>
+        <span>from 12k+ reviews</span>
+      </div>
+    </div>
+  </section>
+
+<section class="stories" id="stories">
+
+  <div class="section-header">
+    <p class="section-tag">TESTIMONI</p>
+
+    <h2 class="section-title">
+      Apa kata mereka setelah<br>
+      menggunakan <em>Jalan Time?</em>
+    </h2>
+
+    <p class="stories__desc">
+      Pengalaman traveller yang menemukan perjalanan impian mereka bersama Jalan Time.
+    </p>
+  </div>
+
+  <div class="stories__grid">
+
+    <article class="story-card">
+      <p class="story-text">
+        “Awalnya bingung mau liburan ke mana, tapi setelah pakai Jalan Time semuanya jadi lebih mudah dan terarah.”
+      </p>
+
+      <div class="story-user">
+<img src="images/mack.png" alt="Mack Theo">
+        <div>
+          <h4>Mack Theo</h4>
+          <span>Bali Traveller</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card">
+      <p class="story-text">
+        “Destinasi yang direkomendasikan aesthetic banget. Jadi pengen travelling terus tiap bulan.”
+      </p>
+
+      <div class="story-user">
+<img src="images/jawir.jpg" alt="Jahwara Ahmad">
+        <div>
+          <h4>Muhammad Rendy</h4>
+          <span>Solo Traveller</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card">
+      <p class="story-text">
+        “Checklist dan itinerary-nya ngebantu banget. Liburan jadi lebih santai dan gak ribet.”
+      </p>
+
+      <div class="story-user">
+<img src="images/miftah.png" alt="miftah">
+        <div>
+          <h4>Miftah Rizky</h4>
+          <span>Adventure Traveller</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+  <section class="cta-banner">
+    <div class="cta-banner__bg">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1400&q=80" alt="Travel background" />
+      <div class="cta-banner__overlay"></div>
+    </div>
+    <div class="cta-banner__content">
+      <h2>Cerita Perjalananmu<br>Dimulai <em>Sekarang.</em></h2>
+      <p> Bergabung bersama 32.000+ traveller yang siap menemukan pengalaman luar biasa.</p>
+      <div class="cta-banner__form">
+        <input type="Email" placeholder="Masukkan Email Anda" />
+        <button>Mulai Sekarang</button>
+      </div>
+    </div>
+  </section>
+
+<section class="faq" id="faq">
+
+  <div class="section-header">
+    <p class="section-tag">PERTANYAAN UMUM</p>
+
+    <h2 class="section-title">
+      FAQ <em>(Frequently Asked Questions)</em>
+    </h2>
+  </div>
+
+  <div class="faq-item active">
+
+    <button class="faq-question">
+      Apakah Jalan Time benar-benar gratis?
+      <span>+</span>
+    </button>
+
+    <div class="faq-answer">
+      <p>
+        Ya, Jalan Time bisa digunakan secara gratis untuk mencari destinasi,
+        membuat itinerary, dan menjelajahi berbagai rekomendasi perjalanan.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="faq-item">
+
+    <button class="faq-question">
+      Saya belum pernah travelling jauh, apakah bisa?
+      <span>+</span>
+    </button>
+
+    <div class="faq-answer">
+      <p>
+        Tentu bisa. Jalan Time membantu kamu mulai dari rekomendasi tempat,
+        itinerary, hingga tips perjalanan untuk pemula.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="faq-item">
+
+    <button class="faq-question">
+      Bagaimana cara membuat perjalanan lebih terencana?
+      <span>+</span>
+    </button>
+
+    <div class="faq-answer">
+      <p>
+        Kamu bisa menggunakan fitur itinerary, checklist perjalanan,
+        dan rekomendasi destinasi agar liburan lebih nyaman dan teratur.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+  <footer class="footer" id="about">
+    <div class="footer__top">
+      <div class="footer__brand">
+<div class="footer__brand">
+  <div class="nav__logo">Jalan<span>Time</span></div>
+</div>
+        <p>For those who believe the world is too vast to see from one place.</p>
+      </div>
+      <div class="footer__links">
+        <div>
+          <strong>Explore</strong>
+          <a href="#">Destinations</a>
+          <a href="#">Travel Guides</a>
+          <a href="#">Map View</a>
+        </div>
+        <div>
+          <strong>Company</strong>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div>
+          <strong>Support</strong>
+          <a href="#">FAQ</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Jalan Time.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
